@@ -1,7 +1,7 @@
 PY := python3
 export PYTHONPATH := src
 
-.PHONY: help test audit contacts ga unsc ga-window unsc-window sql clean
+.PHONY: help test audit contacts ga unsc ga-window unsc-window sql roseltorg clean
 
 help:
 	@grep -E '^[a-z-]+:.*?##' $(MAKEFILE_LIST) | sed 's/:.*##/\t/'
@@ -29,6 +29,11 @@ unsc-window: ## Security Council analysis restricted to 2021-2026
 
 sql:       ## emit the GDELT BigQuery contact-series SQL
 	$(PY) -m rcwatch gdelt-sql
+
+roseltorg: ## Rosatom tender dump: index, extract, summarise (see docs/05)
+	$(PY) -m roseltorg index
+	$(PY) -m roseltorg extract
+	$(PY) -m roseltorg.summary out/roseltorg > /dev/null
 
 clean:
 	rm -rf out/cache __pycache__ .pytest_cache src/rcwatch/__pycache__ tests/__pycache__
