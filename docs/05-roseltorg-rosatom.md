@@ -36,6 +36,8 @@ python3 -m roseltorg index            # both central directories -> index_*.tsv.
 python3 -m roseltorg extract          # all tender JSON -> CSV tables              (~6 min)
 python3 -m roseltorg.summary          # summary.md + foreign_leads.csv
 python3 -m roseltorg fetch 723120     # attachments of given tenders (default skip >200 MB)
+python3 -m roseltorg.todb             # load all tables into out/roseltorg/roseltorg.db (SQLite, ~3 GB)
+python3 src/roseltorg/sanctions.py    # first-screen sanctions check of organisers via OCCRP Aleph
 ```
 
 Everything is written under `out/roseltorg/`, which is git-ignored because the dump
@@ -76,6 +78,8 @@ Things to be careful with. Organiser country comes from the registered address, 
 Russian branch office abroad still shows as Russia. `winner_id` is a platform-internal
 contragent id with no name attached in this dump. Keyword matching on titles is noisy:
 "ЗАЭС" is usually ВПО «ЗАЭС» (Zarubezhatomenergostroy), not the Zaporizhzhia plant.
+
+Leads from the second pass are in `docs/06-roseltorg-leads-2026-12.md`.
 
 ## Next steps
 

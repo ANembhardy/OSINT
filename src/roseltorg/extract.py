@@ -31,12 +31,14 @@ TENDER_COLS = [
     "org_customer_type", "org_country", "org_main_address", "contact_person",
     "contact_email", "contact_phone", "source_system", "is_223_fz", "private",
     "n_lots", "start_price_sum", "delivery_countries", "customers", "n_files",
-    "zakupki_url", "url",
+    "zakupki_url", "url", "payment_terms", "description", "finance_source",
+    "contact_other_info", "cancel_basis",
 ]
 LOT_COLS = [
     "procedure_id", "lot_id", "number", "subject", "status", "start_price",
     "final_price", "currency", "winner_id", "is_foreign", "date_end_contract",
     "customers", "customer_inns", "delivery_places", "okpd2_codes", "okpd2_names",
+    "delivery_terms", "product_requirements", "simple_requirements", "contract_subject",
 ]
 UNIT_COLS = [
     "procedure_id", "lot_id", "name", "name_en", "quantity", "measure_unit",
@@ -121,6 +123,10 @@ def flatten(p: dict) -> tuple[dict, list[dict], list[dict], list[dict]]:
             "delivery_places": " | ".join(x for x in places if x),
             "okpd2_codes": " | ".join(_s(n.get("code")) for n in nom),
             "okpd2_names": " | ".join(_s(n.get("name")) for n in nom),
+            "delivery_terms": " | ".join(_s(d.get("term")) for d in (lot.get("lot_delivery_places") or []))[:4000],
+            "product_requirements": _s(lot.get("product_requirements"))[:4000],
+            "simple_requirements": _s(lot.get("simple_requirements"))[:4000],
+            "contract_subject": _s(lot.get("contract_subject")),
         })
         for u in lot.get("lot_units") or []:
             if u.get("country"):
@@ -154,6 +160,9 @@ def flatten(p: dict) -> tuple[dict, list[dict], list[dict], list[dict]]:
         "delivery_countries": " | ".join(sorted(countries)),
         "customers": " | ".join(sorted(customers)), "n_files": len(files),
         "zakupki_url": p.get("procedure_url"), "url": p.get("url"),
+        "payment_terms": _s(p.get("payment_terms"))[:4000], "description": _s(p.get("description"))[:4000],
+        "finance_source": _s(p.get("finance_source")), "contact_other_info": _s(p.get("contact_other_info")),
+        "cancel_basis": _s(p.get("cancel_basis")),
     }
     return tender, lots, units, files
 
