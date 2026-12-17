@@ -136,6 +136,45 @@ Izotop's own tenders show four steps:
   - It is the only foreign Co-60 teletherapy-class source shipment I found with a named
     destination.
 
+### Follow-up: flight records (December 2026)
+
+I could not find a flight record for this shipment. The shipping window runs from
+9 April to 31 December 2025, and the tenders give no flight number, carrier or date.
+
+**What else the leak adds:**
+
+- **A second source.** On 5 August 2025, Atomspetstrans (Rosatom's transport company)
+  ordered another GIK-8-4 source of 2,750–5,350 Ci (707026). The documents do not give
+  its destination.
+- **Storage in Vladivostok.** On 28 February 2025, Izotop sought 12 months of secure
+  storage for class 7 radioisotope products in Vladivostok, kept in its own transport
+  packages (655076). That would let a shipment wait for a flight.
+- **Who receives it.** The Pyongyang specification has the forwarder hand the cargo
+  "from the customer's representative to the consignee's representative". It gives no
+  further detail.
+- **Vilyuchinsk.** The Vladivostok-to-Vilyuchinsk shipments (642893, 651373) are
+  separate domestic deliveries of lower-activity sources to the Kamchatka naval town.
+
+**Public flight reporting.** NK News logged Russian state flights to Pyongyang in 2025
+but gives no cargo for any of them:
+
+- Il-62M RA-86561 via Vladivostok on 22 February;
+- An-148s via Vladivostok on 27 July and 8 August;
+- two Il-76-sized aircraft on 7 August and two more on 11 August (suspected RA-78817 and
+  RF-78664);
+- Il-76TD RA-76363 via Khabarovsk on 13 December.
+
+Air Koryo also flies Pyongyang–Vladivostok on a regular schedule. None of these can be
+tied to the source on the evidence available.
+
+**Ways to close this:**
+
+- Historical ADS-B data for Vladivostok to Pyongyang, April–December 2025 (OpenSky
+  research access, or paid Flightradar24 or ADS-B Exchange history). The aim is to find
+  cargo flights or extra flights.
+- North Korean media on radiotherapy units in that window.
+- Any later tender in a future leak that awards 670161.
+
 ### Leads to pull
 
 - Cargo flights from Vladivostok to Pyongyang in 2025 that are cleared for class 7
