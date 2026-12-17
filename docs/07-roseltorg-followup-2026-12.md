@@ -110,8 +110,7 @@ One draft contract names a supplier outright.
 
 There are 4,382 security tenders (video, access control, intrusion detection,
 inspection) in `security_index.csv`. Attachments for the 1,412 that have them were
-downloaded, and the first 1,243 were scanned for brands, suppliers and "no substitute"
-clauses (`security_docscan.csv`).
+downloaded and scanned for brands, suppliers and "no substitute" clauses (`security_docscan.csv`).
 
 **Scope limit.** I read these documents only for vendors, components, prices and
 contract terms. I did not extract or summarise sensor or camera placement, perimeter
@@ -133,6 +132,8 @@ detection and IT parts keep appearing in new projects, though:
 | 568949, 569597 (2024-05) | Sverdlovsk research institute of chemical engineering | access-control modernisation | existing Cisco Catalyst and HP servers |
 | 459737 (2023-05) | Atomstroyexport | El-Dabaa site access control (Egypt) | CEIA SMD 600 Plus walk-through detectors |
 | 548455 (2024-03) | Akkuyu Nuclear | physical-protection equipment, Akkuyu (Turkey) | Motorola DM4600e radios |
+| 622034 (2024-11, 75.1m RUB) | Promyshlennye Innovatsii | security installation at SCC (Seversk), isotope plant | Cisco IE industrial switches and GLC-LH-SMD optics (about 26 line items), Nvidia T600 |
+| 691634 (2025-06) | Berkut Monitoring Systems | spare parts for an engineering security complex | Dell PERC controllers, Nvidia Quadro P620, Supermicro disk shelves ("or equivalent") |
 
 Reading these:
 
@@ -145,11 +146,16 @@ Reading these:
   Supplying new units would breach EU rules.
 - **Projects abroad:** the El-Dabaa and Akkuyu purchases are for projects outside
   Russia, where sourcing Western kit can be lawful.
-- **Rescan pending:** the remaining tenders are still converting and will be rescanned.
+- **Cisco, Nvidia and Supermicro:** new installations at SCC in late 2024 and spare
+  parts in mid-2025 specify US-made switches, GPUs and server hardware. All three are
+  on US export-control lists for Russia, so whoever supplied them is a lead.
+- **Totals:** across all 1,412 tenders, 241 name a brand and 53 have a "no substitute"
+  or "compatible with existing" clause. Most of these are Hikvision, Dahua or the
+  Eleron HID reader format, not the HID brand.
 
 ## 6. Plans inside design archives
 
-Of 5,577 design-named archives (27.6 GB), 1,244 have been opened so far. Each was
+Of 5,577 design-named archives (27.6 GB), about 2,000 have been opened so far. Each was
 fetched, its file list read, plan drawings kept and the archive deleted. The file
 listing is `att/design3/archive_listing.tsv`. Plan files found so far:
 
@@ -162,6 +168,16 @@ listing is `att/design3/archive_listing.tsv`. Plan files found so far:
 - **Atomkomplekt:** the Xelent data centre in St Petersburg (414002, 2022). The
   archive includes the site plan and contractors' drawings for its security
   subsystems. I listed these but did not review them.
+- **V/O Izotop:** site layout plan (SPZU) for its base in Staraya Kupavna, Moscow
+  region (564038, 2024-05).
+- **Volgodonsk NPP-Service:** DWG project set for the service building
+  reconstruction, including the construction-organisation plan (566689, 2024-05).
+- **CKBM:** equipment layout sketch for a new design-and-survey job (628549, 2024-11).
+- **Pyrolysis system:** layout of heating zones and equipment on steelwork for a
+  pyrolysis system in building 00UKS (533781, 2024-01).
+
+Most other kept files are part drawings (RENERA busbars and brackets, Isoplit and
+renewables parts), not site plans.
 
 Plan files already found in plain attachments (doc 06 and `site_plans_index.csv`):
 
@@ -204,9 +220,7 @@ are the payment agents.
 
 ## Not done
 
-- **Design archives:** 3,100 archives remain unopened. The stream is still running
+- **Design archives:** about 2,300 archives remain unopened. The stream is still running
   but may not finish before the session ends.
-- **Security rescan:** the last ~170 security tenders still need converting and
-  scanning.
 - **Live portals:** no portal was crawled and no account was used. All live checks
   above are lists for manual follow-up.
