@@ -403,6 +403,143 @@ Korea's Foreign Trade Act; their exact size was not checked.
   threads to pull. Korean customs export data for HS 8543/8479 to China and Turkey
   in 2025–2026 would show whether the line moved.
 
+## 10. Third-country supply routes
+
+**Method.** I pulled every tender that is priced in a foreign currency and delivered to
+Russia, plus every tender whose title mentions import, transit or a foreign port. That
+gave 1,656 tenders (5,861 files, all from the ddosecrets mirror). I converted them to
+text and searched them for:
+
+- title passing outside Russia;
+- an Incoterm or shipping point in a "friendly" hub (China, Hong Kong, Turkey, UAE,
+  Central Asia, the Caucasus, India and others);
+- transit or consolidation wording and "parallel import";
+- named foreign companies, and goods of Western, Japanese, Korean or Taiwanese origin.
+
+That flagged 145 tenders. The 19 with the strongest signal all belong to RENERA. Most
+of the rest are Rosatom's own projects abroad, which are exports rather than imports
+and are listed at the end.
+
+The pattern the user asked about, Western or allied-made goods passing through a third
+country into Russia, shows clearly in one place, RENERA's battery plant. Elsewhere the
+documents show Chinese suppliers selling direct to sanctioned buyers, with Western or
+Japanese parts inside.
+
+### 10.1 RENERA: a whole Korean-made cell plant through China, Turkey and Hong Kong
+
+The formation line in section 9 was not a one-off. Between 4 July and 21 August 2025
+RENERA (UK, Canada and Australia-listed) ran price monitorings for every stage of a
+cell plant. All of them use the same contract template, with these terms:
+
+- a specification table that says "Date of manufacture 2023, Country of manufacturer
+  Republic of Korea";
+- ownership passing "at the place of shipment, China or Turkey";
+- payment through a Gazprombank escort account, with a TVEL surety form.
+
+| Line | Tenders | Currency | Where title passes |
+| --- | --- | --- | --- |
+| Slurry mixing | 698307, 711985 | USD | any Hong Kong port (698307); China or Turkey (711985) |
+| Logistics line for mixing and electrode areas | 697842, 698783 | USD | China or Turkey |
+| Coating, calendering and slitting (2 anode and 2 cathode coating lines, rolling, cutting) | 697412, 698824 | USD | China or Turkey |
+| Z-fold electrode stacking | 697409, 697410, 698797, 698815 | USD | China or Turkey |
+| Automatic cell assembly | 697845, 698781 | CNY | China or Turkey |
+| Formation (section 9) | 697741, 698789, 698820 | KRW (shown as KPW) | China or Turkey |
+| Hi-pot (electrical strength) testing of NMC 811/955 60 Ah cells | 698314, 711992 | USD | any Hong Kong port (698314); China or Turkey (711992) |
+| Module-to-pack assembly with final DSF and EOL test, 30 ppm, 2 sets | 697411, 698788, 698809 | USD | China or Turkey |
+
+- **Price.** One price leaked into a template. The cell assembly contract (697845) says
+  257,301,250 yuan, about US$36 million. With the formation line at 72.15 billion won
+  (about US$52 million), these two lines alone come to close to US$90 million.
+- **The supplier is a pass-through.** The Hong Kong contracts (698307, 698314) oblige
+  the supplier to "buy the products from the manufacturer named by the Buyer at the
+  price agreed between the Buyer and the Manufacturer". RENERA chose the Korean maker
+  and set the price itself. The winning supplier, probably GPB Komplekt again, only
+  carries title through a third country.
+- **Korean law.** Their product marking must meet "the requirements of the Russian
+  Federation and the Republic of Korea", another sign of the Korean origin.
+- **Where the August re-runs differ.** The August re-runs (711985, 711992) drop the
+  country column from the specification but keep the China-or-Turkey clause.
+- **What this looks like.** It looks like a complete 2023-built Korean plant (mixing,
+  electrodes, stacking, assembly, formation, testing and packs) that was made for
+  another customer and then sold on. That fits the Northvolt hypothesis in section 9,
+  but nothing in the documents names the maker. The specifications were OCR'd. They
+  give the technical parameters (for example 30 ppm pack lines and 60 Ah NMC 811/955
+  cells, which confirms the cell chemistry that doc 06 could not verify earlier) but
+  no brand.
+- **Export controls.** The formation, handling and test headings are on Korea's Russia
+  list (section 9). Calendering machines (HS 8420) are not in the February 2024 annex,
+  so each line needs classifying on its own. The plant as a whole is almost certainly
+  covered.
+- **Next.** Korean export statistics for HS 8479.89, 8428, 9030 and 9031 to Hong Kong,
+  China and Turkey in the second half of 2025 would show whether it moved. So would
+  Hong Kong or Turkish company records for any GPB Komplekt-linked entity.
+
+### 10.2 Japanese and Western parts in Chinese-made battery components (RENERA)
+
+- **BMS kit for the Moskvich battery** (668572, April 2025, CNY, FCA Port of
+  Shanghai). The datasheets attached are Murata (Japan) parts, with soldering
+  instructions from Senju Metal and Alpha Metals Japan.
+- **Traction-battery wiring harnesses** (640072, January 2025, CNY, FCA Shanghai). The
+  draft contract names Winpo International Engineering Co., Ltd as the supplier. The
+  drawings call for Molex, JST and Amphenol connectors.
+- **Battery modules by air** (693812, June 2025). They come from the Changsha
+  production site of Shenzhen Hanbd Technology Co., Ltd, FCA Changsha, to Moscow.
+- **Battery parts** (642631, 690818). These ship FOB Shanghai against 100% prepayment.
+- **Sanctions screening.** Neither Winpo nor Hanbd is on any list in OpenSanctions.
+  The Japanese and US-brand parts are the classic diversion route. A Chinese
+  assembler builds them into a product and sells it to a sanctioned buyer.
+
+### 10.3 Sanctioned buyers supplied from China
+
+- **OKBM Afrikantov** (5259077666). OKBM is UK-listed and designs naval and icebreaker
+  reactors. Tender 557878 (April 2024) is for air freight of 64 packages from a
+  supplier's warehouse in Pengzhou, Chengdu, FCA, to OKBM in Nizhny Novgorod. The cargo
+  is stainless bar, pipe, forgings and fasteners (HS 7222, 7304, 7318, 7326, 7616),
+  declared at 1,827,424 yuan. The supplier is not named. Pengzhou is a heavy-equipment
+  and nuclear-component cluster.
+- **Alabuga-Volokno** (1646031132). It is listed by the EU, Japan, Switzerland and New
+  Zealand, and in the US under EO 14024 and on the Entity List.
+  - **PAN precursor.** It ships PAN precursor tow from China repeatedly: 45 forty-foot
+    containers a time, EXW Jilin (499605, 582723, 583873, 587185, 588446, October 2023
+    to July 2024).
+  - **Other freight.** It also ships acrylonitrile and methyl acrylate, and cable from
+    China into the Alabuga zone (717878, 718966, September 2025).
+  - **The supplier.** The supplier is not named. Jilin is home to Jilin Chemical Fiber,
+    China's largest precursor maker, but that link is only a hypothesis.
+  - **Older exports.** The same buyer arranged deliveries to Czechia (411210, November
+    2022) and India in earlier years.
+- **Prepreg-SKM** (7729632610, US SDN). Tender 512040 (November 2023, CNY) buys a
+  slitting line for thermoset and thermoplastic tapes, FCA China.
+- **Leningrad NPP-2 units 3 and 4.** Rosatom Mashinostroenie's draft contract
+  (677206, 678065, April 2025) names Dongfang Turbine Co., Ltd as supplier, FOB Shanghai.
+  This is a direct Chinese supply, not a bridge. It is still worth noting as a
+  substitute for the turbine equipment Russia used to source in Europe. The general
+  contractor is Titan-2, which is listed only by Ukraine.
+- **Tochmash-avto** (3329064483, listed only by Ukraine). Tenders 547402 and 565446
+  (2024, CNY) are for resistance-welding equipment, FOB Shanghai or DDP Vladimir.
+
+### 10.4 Flagged but not imports into Russia
+
+These are Rosatom projects abroad:
+
+- **Kudankulam (India).** Freight shipped to Tuticorin, including equipment loaded at
+  Rijeka, Marseille and Hamburg.
+- **Akkuyu (Turkey).** Supplies DAP or DDP Mersin, plus freight from Gunsan, Korea, to
+  the Akkuyu terminal (619831, 622153). ZiO-Podolsk's condenser for Akkuyu is priced
+  in EUR (552421).
+- **A Chinese site.** CNIITMASH supplies cooling-water equipment DAP to a customer
+  warehouse in China (706002).
+
+They show EU and Korean goods flowing to Rosatom projects abroad, which is a
+different question from bridging into Russia.
+
+NZKhK's 2022 request for a German Wenzel laser tracker (405883, EUR) names the brand
+but not a route.
+
+**Files.** route_hits.csv (145 tenders, with scores and matched text) is in
+out/roseltorg. Attachments and text are in out/roseltorg/att/route and text/route
+(git-ignored).
+
 ## Not done
 
 - **Design archives:** about 2,300 archives remain unopened. The stream is still running

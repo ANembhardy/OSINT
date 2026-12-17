@@ -54,7 +54,7 @@ RENERA's warehouse at Krasnaya Pakhra. The bank named is Gazprombank, US SDN-lis
 since November 2024. Questions: whether this line falls under Korea's Russia export
 restrictions, and whether it shipped. (Follow-up in doc 07, section 9: "ГПБК" is
 GPB Komplekt, a Gazprombank-group supplier. Wonik appears only in the file name, and
-an earlier mention here of "PNE Solution" and NMC 811 cells could not be confirmed.) The
+an earlier mention here of "PNE Solution" could not be confirmed. NMC 811 is confirmed: the hi-pot test line in tender 698314 is for NMC 811/955 60 Ah cells, see doc 07 section 10.) The
 platform shows the currency as KPW, almost certainly a mis-click for KRW. RENERA
 also ran 2023 tenders for a used cell line and battery parts delivered from South
 Korea.
