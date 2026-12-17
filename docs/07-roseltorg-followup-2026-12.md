@@ -336,6 +336,60 @@ attachments in the dump).
 Service permit for the free customs zone procedure (628648, 629999). That lets the
 imported equipment and components for the Technopolis building enter duty-free.
 
+**Follow-up: the maker and Korea's export controls (checked 2026-12-17).**
+
+*Manufacturer.* No document in the dump names the Korean maker. The only Korean name
+is "Wonik" in the file name of the later contract version. The specification says the
+line must be new and built no earlier than 2023, but it is being bought in mid-2025.
+That fits a finished line that was never delivered to its original customer.
+- **Candidates:** the Korean makers of formation lines are Wonik PNE (formation and
+  cycler equipment, from its acquisition of PNE Solution), A-Pro and Hanwha Momentum.
+- **Wonik PNE's history:** it supplied formation equipment to Northvolt and Verkor in
+  Europe.
+- **Stranded equipment:** when Northvolt Ett went bankrupt in October 2024, Korean
+  equipment makers such as SFA halted contracts and said finished stock would go to
+  other customers.
+- **No public record:** no public filing or report links Wonik PNE, or any of the
+  others, to RENERA or Russia. The 72.15bn won figure does not appear in Korean
+  disclosure searches.
+- **Next steps:** Korean export statistics for formation equipment (HS 8504.40 or
+  8479.89) to China and Turkey in 2025, Wonik PNE's DART filings for cancelled or
+  re-assigned contracts, and Turkish and Chinese import data.
+
+*Korea's controls.* MOTIE's annex 2-2 (상황허가 대상품목), version of 22 Feb 2024 with
+1,159 items, was read in full. It has since been widened to 1,402 items (35th
+amendment, 2024), so the older version can only understate what is covered. The
+annex decides by HS code (General Note 3). It covers new and used goods (Note 2). It
+also says a non-controlled plant must not be used to export controlled components
+that are its main elements (Note 1). For Russia and Belarus the rule is a ban, with
+case-by-case exceptions that are in principle refused.
+
+Codes relevant to the formation line in the February 2024 list:
+
+| Line component | Likely HS | On the Russia list? |
+|---|---|---|
+| Whole line as a functional unit | 8479.89 | Yes, item 822 (machines with individual functions, n.e.s.) |
+| Stacker cranes, conveyors, sorters, tray handling | 8428.39 / 8428.90 | Yes, items 696 and 698 |
+| IR/OCV testers, electrical test equipment | 9030.39 / 9030.89 | Yes, items 1143 and 1147 |
+| Other measuring and inspection machines (the separate visual inspection line) | 9031.80 | Yes, item 1153 |
+| Control computers | 8471.50 | Yes, item 796 |
+| Pre-charge and formation units, if classed as static converters | 8504.40 | Only converters for computers (item 877) in the February 2024 version. The 1,402-item version has not been checked. |
+| Lithium-ion cells (the July 2025 air freight) | 8507.60 | Yes, item 885 |
+
+The conclusion is that, whichever way the formation line is classified as a whole,
+much of it, and probably the line itself, is on Korea's Russia list. The only escape
+route is classing the formation units as general static converters, and even then
+the cranes, handling and test equipment are controlled. Lithium-ion cells (8507.60)
+are listed outright. So the 15 pallets of cells in RENERA's July 2025 Incheon–Moscow
+air freight needed a licence, unless it was a pre-2024 contract or an exempt case.
+
+A breach needs an actual export. The documents show plans: an RFQ, draft contracts,
+insurance and freight tenders. They do not show that anything shipped. Routing the
+sale through China or Turkey does not take it outside Korea's controls if the
+exporter knew the destination was Russia, and the Korean government has said it
+targets exactly this kind of third-country diversion. The penalties are under
+Korea's Foreign Trade Act; their exact size was not checked.
+
 **Why it matters and what to check next.**
 - **Korean export controls:** Korea restricts exports to Russia of a long list of
   industrial goods by HS code. The formation and inspection lines need classifying
