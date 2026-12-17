@@ -112,3 +112,41 @@ Every one of Tochmash's 69 front-line purchases (drones, jammers, radios and so 
 The cross-check narrows the "Western goods to sanctioned Rosatom buyers" story to three post-designation awards with documents: Tochmash January 2024 (EU-made, in euros), Tochmash December 2023 (Iscar, in yuan) and NIKIMT December 2023 (Siemens). There are also a handful of repeat winners whose names sit one manual lookup away. These are small sums. The strongest version of the story is not any single purchase. It is that the same platform winner IDs keep supplying Western industrial brands to several listed Rosatom companies through the central buyer Promyshlennye Innovatsii.
 
 For Tochmash, the leak gives four named counterparties, one with an INN, and a probable link to unit numbers. That is enough to start a supplier profile, but each name needs a registry check before it goes anywhere.
+
+## 8. Aleph (OCCRP) checks, December 2026
+
+I searched aleph.occrp.org through the connected proxy, using the API only. Company officers' names are left out of this file. They are in the Aleph records cited.
+
+### Tochmash's suppliers
+
+- **LDL-NN (ООО ГК «ЛДЛ-НН»), INN 5262307790.**
+  - Confirmed in the Russian company register (EGRUL): OGRN 1145262012158, registered 15 October 2014, Vaneeva st. 205, Nizhny Novgorod. Its registered activity is wholesale of other machinery and equipment (46.69).
+  - It is a small, single-person company: one individual is both its only owner and its director.
+  - That person holds no other company in Aleph.
+  - The company appears in no leak and in no sanctions list in Aleph.
+  - In short, it is a one-person trading company used by Tochmash as a supplier, including for the Fanuc servomotors.
+- **Krona-KS (ООО «Крона-КС»).**
+  - The only active company of that name in Aleph is INN 6674186017 (OGRN 1069674068815) in Yekaterinburg. Its activity is wholesale of household electrical goods.
+  - It belongs to the "Krona" computer and electronics retail group. The same director runs or owns Krona Labs, AM Office, ABSM, Exakt and the older Krona Computer Salon.
+  - It appears in the 2022 VGTRK email leak as a supplier in the state broadcaster's purchase ledgers, and once in a 2013 Promsvyazbank table.
+  - The Tochmash drafts give no INN, so it isn't proven that this is Tochmash's counterparty. An electronics wholesaler selling Baofeng radios would fit, though. One Aleph procurement record links the name to INN 6671255713, which EGRUL shows is a Yekaterinburg chess school, so that record is a data error.
+- **Intekhnika (ООО «Интехника»).** Aleph has 24 companies of this name. The likeliest matches for a seller of cutting tools are two Moscow machinery wholesalers, INN 7717620201 and INN 7729471667. Without an INN in the draft, this can't be narrowed down.
+- **Magistral (ООО «Магистраль»).** The name is too common to resolve without an INN or address. I didn't attempt it.
+
+### Buyers and winners
+
+- **Tochmash.** Aleph's copy of Ukraine's procurement register shows two contracts from the state holding company Artem (Kyiv) with Tochmash:
+  - 16 November 2010, about UAH 4.8 million, for radar and radio components for the R-27 missile and "Strizh-M" item 9-G-1103;
+  - 28 April 2012, about UAH 85.2 million, for 400 units of 9-G-1103 "Strizh-M" and 340 units of 9-D-1023.
+
+  This is historical context: Tochmash was a component supplier to Ukraine's air-to-air missile production before 2014.
+
+  EGRUL also lists four Tochmash subsidiaries: Prompark-Servis, Tochmash-Avto, Stankomash and Instrumental Firm "Pioner".
+- **Promyshlennye Innovatsii (7725524660).** This is Rosatom's central procurement organiser for most of the awarded lots in sections 2 and 3. It appears in the 2022 Tendertech leak, which comes from a broker of the bank guarantees bidders post to enter tenders. Those 2019–2020 guarantee files name the organiser and its Gazprombank account. None of the leak's registry or zakupki numbers for our repeat winners' tenders (2019–2022) match anything in Aleph, so this route didn't name any winner.
+- **NIKIMT-Atomstroy (7715719854).** It appears in the Tendertech leak (24 files), in VGTRK emails, and in the leaked Emergencies Ministry fire-risk categorisation lists. Nothing there bears on the Siemens purchase.
+- **Chepetsk (1829008035).** It appears in the Tendertech leak (12 files), in Bashkortostan Roskomnadzor emails and in a Promsvyazbank table. Nothing there bears on the Western-brand purchases.
+- **Centrotech (6629020796).** It appears only in sanctions lists and registry entries.
+
+### What this changes
+
+Aleph gives LDL-NN a confirmed identity: a one-person Nizhny Novgorod machinery trader. It also gives a plausible but unproven identity for Krona-KS, the Yekaterinburg Krona electronics group. It doesn't put names to any of the platform winner IDs. That still needs the zakupki.rosatom.ru protocol pages, checked manually under opsec, or a source that links platform company IDs to INNs.
