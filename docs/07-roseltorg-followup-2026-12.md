@@ -1,0 +1,212 @@
+# Roseltorg / Rosatom dump: follow-up (2026-12-17)
+
+This follows up on `06-roseltorg-leads-2026-12.md`. It covers six things: a live
+sanctions recheck, supplier names from the occupied-territory tenders, distributors
+behind the Western-brand tenders, the security-system tenders, plan files inside design
+archives, and a manual checklist for the payment-agent winners. The CSVs named here
+are in `out/roseltorg/` (git-ignored because they hold staff names and contacts).
+The code in `src/roseltorg/` regenerates them.
+
+A correction to doc 06 comes first. It said Promsvyazbank does not appear in the dump.
+That was true of the metadata, but the attachments name it hundreds of times (section 2).
+
+## 1. Live sanctions recheck
+
+Every organiser and lot customer INN was matched against the current OpenSanctions
+`targets.simple` export, downloaded 2026-12-17. Only real sanctions datasets count;
+company registers and PEP lists are ignored. The output is `sanctions_live.csv`, made
+by `src/roseltorg/sanctions_live.py`.
+
+- **Organisers:** 190 of the 309 organisers are on at least one list. Of all 332
+  entities screened, 45 are US-listed, 16 EU, 21 UK and 196 Ukraine (NSDC).
+- **Unlisted occupied-territory operators:** the companies that run Rosatom's business
+  in occupied Ukraine are still on no list, by INN or by name. They are Energosbyt
+  Luhansk (9725129223, 311 tenders), Energosbyt Donetsk (9725129199, 286), Energosbyt
+  Zaporozhye (9725129181, 195), Energosbyt Kherson (9725129343, 129) and
+  Teplovodokanal of Enerhodar (9721235012, 68). The ZNPP operating company (9721179921)
+  is listed by the US, UK, Canada, Australia, New Zealand and Ukraine. Its sister
+  companies are not. This is the clearest designation gap in the data.
+- **Unlisted Novovoronezh firm:** Novovoronezh NPP-Avto (3651008478, 3,793 tenders) is
+  on no list either.
+- **Payment-agent organisers:** CKBM (7806394392) and the two Rosatom training ANOs
+  (7706470787, 4025450383) are listed by Ukraine only. Rosatom Additive Technologies
+  is listed by the US, UK, Canada and Ukraine. VNIINM (Bochvar institute)
+  (7734598490) is listed by the UK and Ukraine.
+
+## 2. Promsvyazbank and the A7 thread
+
+PSB (INN 7744000912) is the Russian state bank for defence and for the occupied
+regions, and A7 was built around it. It appears in the documents of 394 tenders from
+2024–2025:
+
+| Organiser | Tenders naming PSB |
+|---|---|
+| Energosbyt Luhansk | 174 |
+| Energosbyt Donetsk | 110 |
+| Energosbyt Kherson | 84 |
+| Teplovodokanal (Enerhodar) | 21 |
+| Energosbyt Zaporozhye | 3 |
+| VPO Tochmash | 2 |
+
+In the occupied-territory contracts PSB is the organiser's own bank. The accounts are
+held at PSB in Moscow, at the Luhansk branch, and at the Yaroslavl branch for
+Teplovodokanal. The Tochmash case is the LDL-NN contract in section 4. So the Rosatom
+entities in occupied Ukraine bank with PSB, and so does at least one supplier of
+Western parts to a sanctioned Rosatom plant.
+
+There is still no mention of A7, A7A5 or Grinex. Every "A7" hit was a part number or
+a grade.
+
+## 3. Occupied Ukraine: who supplies the Energosbyt companies
+
+The documents of 824 occupied-territory tenders were scanned for third-party INNs and
+company names (`occupied_docscan.csv`). Most named parties are price-quote respondents
+or payees, not confirmed winners. All of the INNs below were checked against
+OpenSanctions.
+
+| Tender | Organiser and subject | Named party | Role | Listed? |
+|---|---|---|---|---|
+| 694336 (2025-06) | Energosbyt Luhansk, smart electricity meters | Energomera Engineering 2635812104 (Stavropol); Avangard 6732166118 (Smolensk, Incotex/"Mercury" meters); AtomTsifroSbyt 9725039450 (Rosatom) | price-quote respondents | no |
+| 677115 (2025-04) | Energosbyt Kherson, office rental | a sole proprietor registered in Crimea (details in `occupied_docscan.csv`) | sub-lessor in the draft lease | no |
+| 697755 (2025-07) | Teplovodokanal Enerhodar, crane inspection | OOO "KTsPB" 9103087507 (Crimea) | named contractor | no |
+| 678236 (2025-05) | Energosbyt Luhansk, Aktion 360 subscription | Forpost-Krasnodar 2312202486; Aktion 360 Don 6164135103 | quote respondents | no |
+| 712485 (2025-08) | Energosbyt Donetsk, bill printing and delivery | GUP DNR "Voda Donbassa" 9303031163; DNR regional housing fund 9303039476 | payees whose charges go on the joint bills | no |
+| 721535 (2025-09) | Energosbyt Kherson, bill printing | Forms Technology 7706225224; BBS 5043059336 | quote respondents | no |
+| 533732 (2024-01) | Energosbyt Luhansk, vehicle insurance | Soglasie Insurance 7706196090; Surgutneftegaz Insurance 8601023568 | insurer quotes | Soglasie: EU (2026), AU, CA, CH and others. SNG Insurance: US non-SDN list and Ukraine |
+
+What this gives an investigator:
+
+- **Meters:** Rosatom's Luhansk retailer sources smart meters from mainstream Russian
+  makers. Energomera and Incotex are both large exporters of meters, so they are worth
+  checking against EU and UK lists, and for EU subsidiaries.
+- **Insurance:** a Russian insurer listed by the EU in 2026 was quoting to insure
+  vehicles in occupied Luhansk in January 2024.
+- **Joint billing:** the Donetsk contract shows Energosbyt Donetsk acting as the
+  billing agent for the occupation authority's water company and housing fund.
+
+## 4. Western-brand tenders: distributors
+
+Attachments of the 432 high-priority-goods tenders were scanned (`brands_docscan.csv`).
+Twenty-two insist on original parts or allow no substitutes. Examples:
+
+- Zeiss microscope service at SCC
+- Canberra spectrometer repair at NZKhK
+- Heidenhain and Fanuc parts for OKBM Afrikantov
+- Endress+Hauser instruments for Alabuga-Volokno
+- microchips for a Rosatom instrument-making institute
+
+One draft contract names a supplier outright.
+
+- **Supplier:** OOO GK "LDL-NN" (INN 5262307790, OGRN 1145262012158, Nizhny Novgorod,
+  ul. Vaneeva 205, office 210; bank: PSB, Privolzhsky branch).
+- **Tenders:** it is pre-filled as the seller in VPO Tochmash's draft contracts for
+  Fanuc servo motors (tenders 569245, 2024-05-22, and 572034, 2024-05-30).
+- **Status:** Tochmash is on the US SDN list and the EU list. LDL-NN is on no list.
+  Fanuc is Japanese, and Japan bans exports of machine-tool parts to Russia.
+- **Next step:** this is the most concrete diversion lead so far. Pull LDL-NN's
+  customs records and its other customers.
+
+## 5. Security systems
+
+There are 4,382 security tenders (video, access control, intrusion detection,
+inspection) in `security_index.csv`. Attachments for the 1,412 that have them were
+downloaded, and the first 1,243 were scanned for brands, suppliers and "no substitute"
+clauses (`security_docscan.csv`).
+
+**Scope limit.** I read these documents only for vendors, components, prices and
+contract terms. I did not extract or summarise sensor or camera placement, perimeter
+layout, guard posts or response procedures at nuclear sites. Some of the organisers
+run weapons work.
+
+The general picture matches the metadata. After 2022 the cameras are Hikvision,
+HiWatch and Dahua, plus Russian Beward and RVi, with Sony sensors inside. Western
+cameras and access-control products drop out. Western and Taiwanese network,
+detection and IT parts keep appearing in new projects, though:
+
+| Tender | Organiser | Project | Components named |
+|---|---|---|---|
+| 571512 (2024-05, 71.5m RUB), 557804, 562165 | NPK Dedal (state defence order supplier; Ukraine-listed) | engineering security equipment, Kalinin NPP | Moxa industrial switches, NPort converters, ioLogik modules |
+| 664108 (2025-03) | Atomstroyexport | access control and alarms, Kursk NPP-2 unit 1 | Moxa SFP modules and media converters |
+| 667633 (2025-04) | Atomstroyexport | construction-site personnel and vehicle control | Moxa, Cisco SFP-10G-SR, Milestone, Optex, Bosch, HID multiCLASS |
+| 629141 (2024-12, 90.4m RUB) | Techsnabexport (Tenex) | rebuild of the Tenex-TS terminal's physical-protection system | Axis cameras, Moxa NPort, Dell, Tyco |
+| 644222 (2025-01), 719365 (2025-09, 8.3m RUB) | Berkut Monitoring Systems (7706433961, not listed) | maintenance of an engineering security complex | CEIA HI-PE metal detectors, Cisco 2960X, Vertiv, Sony; Panasonic PBX parts "no substitute" |
+| 568949, 569597 (2024-05) | Sverdlovsk research institute of chemical engineering | access-control modernisation | existing Cisco Catalyst and HP servers |
+| 459737 (2023-05) | Atomstroyexport | El-Dabaa site access control (Egypt) | CEIA SMD 600 Plus walk-through detectors |
+| 548455 (2024-03) | Akkuyu Nuclear | physical-protection equipment, Akkuyu (Turkey) | Motorola DM4600e radios |
+
+Reading these:
+
+- **Moxa:** Moxa (Taiwan) shows up across Rosatom's protection projects, including the
+  Dedal defence-order contract and Kursk NPP-2. Taiwan's export rules have covered
+  some networking goods to Russia since 2022. A check on the Moxa distribution chain
+  into Russia is worthwhile.
+- **CEIA:** CEIA (Italy) metal detectors are named in 2025 maintenance contracts for
+  Russian security systems. That may only be servicing kit installed before 2022.
+  Supplying new units would breach EU rules.
+- **Projects abroad:** the El-Dabaa and Akkuyu purchases are for projects outside
+  Russia, where sourcing Western kit can be lawful.
+- **Rescan pending:** the remaining tenders are still converting and will be rescanned.
+
+## 6. Plans inside design archives
+
+Of 5,577 design-named archives (27.6 GB), 1,244 have been opened so far. Each was
+fetched, its file list read, plan drawings kept and the archive deleted. The file
+listing is `att/design3/archive_listing.tsv`. Plan files found so far:
+
+- **Angarsk AECC:** general plan for the lithium hydroxide monohydrate plant (307014,
+  2021, drawing 897-301б-ГП).
+- **Smolensk NPP-Service:** general plan behind an environmental-measures design job
+  (634305, 2024-12).
+- **Atomdata-Center:** site utility layouts for a data-centre site: roads, heating,
+  water, power, phone ducts and HVAC (606401, 2024-09).
+- **Atomkomplekt:** the Xelent data centre in St Petersburg (414002, 2022). The
+  archive includes the site plan and contractors' drawings for its security
+  subsystems. I listed these but did not review them.
+
+Plan files already found in plain attachments (doc 06 and `site_plans_index.csv`):
+
+- **Tailings dams:** NZKhK tailings dam monitoring (561432, 715220); reconstruction of
+  CMP tailings no. 3 (671779, 672729).
+- **Radwaste:** a solid radwaste store for 5,700 containers (407542).
+- **Alabuga-Volokno:** a temporary road to a tent structure (709233, 2025-08).
+- **SCC:** the nitrogen-hydrogen station (467070, 540106).
+- **Kazakhstan:** Rusatom Service surveys for the Ust-Kamenogorsk TPP (716049, 716354).
+
+## 7. Payment-agent winners: manual checklist
+
+The winners are not in the dump. Every lot shows status 8 (completed) with no winner
+or final price. zakupki.rosatom.ru is a JavaScript application that streams search
+results, so reading it would take many requests from an identifiable cloud address.
+I stopped after two page loads. Check these by hand over Tor: search the registry
+number on `https://zakupki.rosatom.ru/?link=procurements`, then open the result's
+"Протоколы" tab for the winner.
+
+| Registry no. | Platform ID | Date | Organiser INN |
+|---|---|---|---|
+| ATOM01072400244 | 581817 | 2024-07-01 | 7724424381 Rosatom Additive Technologies |
+| ATOM04072400242 | 583067 | 2024-07-04 | 7806394392 CKBM |
+| ATOM05072400377 | 583646 | 2024-07-05 | 7806394392 CKBM |
+| ATOM08072400220 | 583889 | 2024-07-08 | 7724424381 |
+| ATOM08072400292 | 583963 | 2024-07-08 | 7806394392 |
+| ATOM22072400025 | 587688 | 2024-07-22 | 7724424381 |
+| ATOM01082400211 | 591539 | 2024-08-01 | 7724424381 |
+| ATOM14022500390 | 650251 | 2025-02-14 | 7706470787 Rosatom Corporate Academy |
+| ATOM24042500204 | 675946 | 2025-04-24 | 7706470787 |
+| ATOM18062500331 | 691976 | 2025-06-18 | 4025450383 Rosatom Technical Academy |
+| ATOM08092500227 | 717024 | 2025-09-08 | 7734598490 |
+| ATOM07072500304 | 697741 | 2025-07-07 | 5410043399 RENERA (Wonik line) |
+| ATOM09072500424 | 698820 | 2025-07-09 | 5410043399 RENERA (Wonik line) |
+
+Rosatom does not publish many of its 223-FZ results on the federal EIS
+(zakupki.gov.ru), but searching the registry numbers there is a cheap second check.
+The protocols, where public, list every bidder's name and INN, and in practice those
+are the payment agents.
+
+## Not done
+
+- **Design archives:** 3,100 archives remain unopened. The stream is still running
+  but may not finish before the session ends.
+- **Security rescan:** the last ~170 security tenders still need converting and
+  scanning.
+- **Live portals:** no portal was crawled and no account was used. All live checks
+  above are lists for manual follow-up.

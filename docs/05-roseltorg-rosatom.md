@@ -38,6 +38,8 @@ python3 -m roseltorg.summary          # summary.md + foreign_leads.csv
 python3 -m roseltorg fetch 723120     # attachments of given tenders (default skip >200 MB)
 python3 -m roseltorg.todb             # load all tables into out/roseltorg/roseltorg.db (SQLite, ~3 GB)
 python3 src/roseltorg/sanctions.py    # first-screen sanctions check of organisers via OCCRP Aleph
+# live recheck against the current OpenSanctions export (download targets.simple.csv first)
+PYTHONPATH=src python3 -I src/roseltorg/sanctions_live.py targets.simple.csv
 ```
 
 Everything is written under `out/roseltorg/`, which is git-ignored because the dump

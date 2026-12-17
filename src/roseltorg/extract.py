@@ -243,3 +243,45 @@ def fetch_attachments(procedure_ids: list[str], dest: str, cache_dir: str, max_m
         got.append(path)
         print(f"  {path}  ({m.usize/1e6:.1f} MB)", file=sys.stderr)
     return got
+
+
+def fetch_many(procedure_ids, dest: str, cache_dir: str, max_mb: float = 200, workers: int = 8,
+               name_filter=None) -> dict:
+    """Parallel version of fetch_attachments for many tenders. Skips files already on disk.
+    ``name_filter`` (callable on the archive path) restricts which files are pulled."""
+    from concurrent.futures import ThreadPoolExecutor
+    z = open_data_zip(cache_dir)
+    want = {f"data_{i}" for i in procedure_ids}
+    jobs = []
+    for m in z.members:
+        parts = m.name.split("/")
+        if m.is_dir or len(parts) < 4 or parts[2] not in want:
+            continue
+        if name_filter and not name_filter(m.name):
+            continue
+        if m.usize > max_mb * 1e6:
+            continue
+        safe = [re.sub(r"[^\w.\-\[\]() ]", "_", x).lstrip(".") or "_" for x in parts[2:]]
+        path = os.path.join(dest, *safe)
+        if os.path.exists(path) and os.path.getsize(path) == m.usize:
+            continue
+        jobs.append((m, path))
+    stats = {"files": len(jobs), "bytes": sum(m.usize for m, _ in jobs), "errors": 0}
+
+    def one(job):
+        m, path = job
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        try:
+            z.extract(m, path + ".part"); os.replace(path + ".part", path)
+        except Exception as e:  # keep going; report at the end
+            print(f"  ERR {m.name}: {e}", file=sys.stderr); return 1
+        return 0
+
+    t0 = time.time()
+    with ThreadPoolExecutor(workers) as ex:
+        for i, err in enumerate(ex.map(one, jobs), 1):
+            stats["errors"] += err
+            if i % 200 == 0:
+                print(f"  {i}/{len(jobs)} files, {time.time()-t0:.0f}s", file=sys.stderr, flush=True)
+    stats["seconds"] = round(time.time() - t0)
+    return stats

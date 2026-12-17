@@ -16,8 +16,10 @@ be established separately.
 
 ## 1. Payments and the A7 thread
 
-There is no direct mention of A7, A7A5, Promsvyazbank or Grinex anywhere in the
-metadata or in the attachments read so far ("А7" hits are an aluminium grade).
+There is no direct mention of A7, A7A5 or Grinex anywhere in the metadata or in the
+attachments read so far ("А7" hits are an aluminium grade). Promsvyazbank does not
+appear in the metadata, but the follow-up found it in the attachments of 394
+occupied-territory and supplier tenders; see doc 07, section 2.
 
 What the dump does show is the demand A7 exists to meet. Between July 2024 and
 September 2025 eleven tenders sought "payment agent services for international
