@@ -218,6 +218,59 @@ Rosatom does not publish many of its 223-FZ results on the federal EIS
 The protocols, where public, list every bidder's name and INN, and in practice those
 are the payment agents.
 
+## 8. DSP ("for official use") documents
+
+Searching the 459,816 attachment names for DSP markings gives 157 files. Most are
+the NDAs and access procedures that Rosatom buyers attach instead of the restricted
+spec: the bidder signs, and the DSP document is sent by courier or registered post.
+After removing those, 88 files in 76 tenders remained. They were downloaded from the
+leak mirror, converted, and OCR'd where they were scans. The index is
+`out/roseltorg/dsp/dsp_index.csv`. Some hits are false: "ДСП-120" is an electric arc
+furnace, and VNIIEF's "spec" files (286762, 598473, 243309) are placeholders saying
+the real spec is released only after signing an NDA.
+
+What the genuine DSP material and its surrounding tenders show:
+
+- **NPO Centrotech (INN 6629020796, US SDN and Ukraine listed):** TVEL's gas
+  centrifuge maker in Novouralsk. In 2024–2025 it ran DSP-classified purchases of:
+  - a robotic complex of three CNC machining centres (715368, 715508)
+  - a second robotic complex (715779)
+  - a CNC machining centre with manipulator, model JHV-1020, maker unverified (719171)
+  - a video measuring system for a part called "cover 1034" (723839, 723852;
+    the DSP spec itself is in the dump)
+  - moving its centrifuge-production equipment (689427)
+
+  Its open tenders since March 2022 ask by name for Western industrial parts:
+  - Phoenix Contact (20 tenders), Weidmüller (12), SMC (10), ABB (6), Siemens (5)
+  - Kennametal/Gühring (5), Mitsubishi tooling (4), Fanuc robot modernisation (3)
+  - Festo, Parker, Yaskawa servo motors, Agilent repair kits, Hexagon, Sandvik, Iscar
+
+  The Siemens tender of 2025-10-09 (725877) lists S7-1200 CPUs and modules and
+  Sinamics cables "for the manufacture of printers". It says equivalents are not
+  allowed and attaches a justification. Many of these tenders also require proof
+  that the goods come through an official distributor. No supplier is named in the
+  documents. The winners are the next thing to check (zakupki.rosatom.ru, manually).
+- **BREST-OD-300 (lot code SHB):** Concern Titan-2 ran 251 equipment lots for the
+  lead-cooled fast reactor at Seversk from 2023 to 2025, under DSP NDAs. Items
+  include steam-generator tooling, supports with collimators, reference channels,
+  neutron calibration sources, radwaste handling equipment and pumps. No foreign
+  brands appear in the metadata.
+- **Swiss and Swedish spare parts, "no analogues":** MSZ Elektrostal bought diamond
+  indenters for an Ernst (Swiss) AT-130 hardness tester in 2021 and 2023 (363707,
+  568676). The DSP spec rules out analogues because the tester is already installed.
+  AEM-Spetsstal (Izhora) ordered SKF bearings with analogues forbidden (580376, 2024).
+- **SCC Lauffer press:** SCC orders tooling made to its own drawings for a Lauffer
+  (German) press (642922, 657378, 2025). This shows the press is in use, but it is not
+  a purchase from Germany.
+- **VNIIEF (Sarov, EU/UK/US listed):** the DSP content is withheld. The metadata shows
+  "measuring equipment" for 45.9m RUB awarded in 2021 (286762), a 40m RUB "secure
+  full-lifecycle system" (243309), and 52.6m RUB of R&D for a project whose name is
+  replaced by "...." (598473, 2024).
+
+So the restricted specs are mostly not in the dump. The DSP flag is still useful
+because it marks which purchases a plant considers sensitive. Centrotech's is the
+cluster worth pursuing, together with its open orders for EU and US branded parts.
+
 ## Not done
 
 - **Design archives:** about 2,300 archives remain unopened. The stream is still running
