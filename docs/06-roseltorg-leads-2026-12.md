@@ -47,14 +47,14 @@ Foreign-currency tenders by year show the shift: yuan tenders go from 4 in 2021 
 
 **Korean battery production line routed through China or Turkey.** Tenders 697741,
 698789 and 698820 (July 2025) by RENERA, Rosatom's battery company (UK, Canadian and
-Australian listed), seek a lithium-ion cell formation line (NMC 811, 60 Ah cells,
-about 60,000 cells a day). The attached draft contract is titled "ГПБК – РЭНЕРА –
+Australian listed), seek a lithium-ion cell formation line (60 Ah cells, about 60,000 cells a day). The attached draft contract is titled "ГПБК – РЭНЕРА –
 Wonik", is priced at 72.15 billion won with country of manufacture "Republic of
 Korea", and passes title to RENERA in China or Turkey with delivery DAP Moscow to
 RENERA's warehouse at Krasnaya Pakhra. The bank named is Gazprombank, US SDN-listed
-since November 2024. Wonik PNE is the Korean firm that absorbed PNE Solution, whose
-name appears in the item description. Questions: whether this line falls under
-Korea's Russia export restrictions, whether it shipped, and what "ГПБК" is. The
+since November 2024. Questions: whether this line falls under Korea's Russia export
+restrictions, and whether it shipped. (Follow-up in doc 07, section 9: "ГПБК" is
+GPB Komplekt, a Gazprombank-group supplier. Wonik appears only in the file name, and
+an earlier mention here of "PNE Solution" and NMC 811 cells could not be confirmed.) The
 platform shows the currency as KPW, almost certainly a mis-click for KRW. RENERA
 also ran 2023 tenders for a used cell line and battery parts delivered from South
 Korea.

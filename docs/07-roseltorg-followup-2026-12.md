@@ -271,6 +271,84 @@ So the restricted specs are mostly not in the dump. The DSP flag is still useful
 because it marks which purchases a plant considers sensitive. Centrotech's is the
 cluster worth pursuing, together with its open orders for EU and US branded parts.
 
+## 9. RENERA's Korean supply chain
+
+The formation line from doc 06 is one part of a larger flow of Korean equipment and
+parts into RENERA's new 4 GWh cell, module and pack plant in Moscow. The plant sits
+in the Technopolis Moscow special economic zone; the formation-line delivery address
+is RENERA's warehouse at Krasnaya Pakhra. The documents are in
+`out/roseltorg/att/renera`.
+
+**The formation line (697741, 698789, 698820; July 2025).**
+
+- **Supplier:** in the first version of the draft contract (697741) the seller is
+  already filled in. It is «ГПБ Комплект» (АО) (GPB Komplekt, INN 7724377290, OGRN
+  1167746754801, Moscow, Valovaya 26), which banks at Gazprombank. Its deputy general
+  director is also the addressee of RENERA's request for quotation. "ГПБК" in the
+  later file name stands for GPB Komplekt.
+- **Status:** GPB Komplekt is on no sanctions list. OpenSanctions has it only in the
+  Russian company register and the securities depository (it has issued bonds).
+- **Price:** 72,150,000,000 Korean won, VAT-free as an import. The specification
+  gives the country of manufacture as the Republic of Korea, built in 2023.
+- **Ownership and delivery:** title passes to RENERA "outside the Russian Federation,
+  namely in China or Turkey". RENERA itself does the Russian customs clearance and
+  takes delivery at its Krasnaya Pakhra warehouse.
+- **Payment:** payment goes into a ring-fenced account at Gazprombank, a "bank
+  escort" regime, and any sub-suppliers must open accounts there too. Gazprombank is
+  listed by the EU, UK, Switzerland, Canada, Australia and New Zealand, and has been on
+  the US SDN list since November 2024. TVEL guarantees RENERA's obligations. TVEL is
+  listed only by Ukraine.
+- **Scale:** 161 press pre-charge units, 160 formation units of 72 channels, IR/OCV
+  testers, sorters, 14 stacker cranes and an IT management system, for 60,036 cells a
+  day at 60 Ah. That is roughly 4–5 GWh a year, the whole plant's capacity.
+- **Korean maker:** Wonik appears only in the file name of the later version
+  ("ГПБК – РЭНЕРА – Wonik"). The contract text names no Korean company. The earlier
+  note that "PNE Solution" appears in the item description could not be confirmed and
+  should be dropped.
+- **Platform currency:** "KPW" (North Korean won) on the platform is a data-entry
+  error. The contract is in KRW.
+
+**A second Korean line, insured in won (665536, 667464; March–April 2025).** RENERA
+sought cargo insurance through Rosatom's insurance broker, AO "Atomny Strakhovoy
+Broker" (INN 7705038292). The insured cargo is a "visual inspection line for
+lithium-ion cell production" for the same plant, with a maximum cargo value of
+35,224,000,000 KRW. The route runs from ports in China or South Korea to the
+construction site in Russia, and the policy excludes the Black and Azov seas. The
+signed specification file is named "Huminrobotics", which may point to the Korean
+maker; this is unverified.
+
+**Direct freight from Korea (703135, 703367, 709765; July–August 2025).** These are
+air and sea freight tenders from Incheon airport (FCA ICN) and Busan port (FOB
+Busan) to Technopolis Moscow. In each case the shipper handles Korean export
+clearance. The cargo is 20 pallets of battery-module hardware: busbars, boards,
+covers, clamps, fuse holders and fasteners. Fifteen of the pallets are lithium-ion
+cells, UN3480.
+
+**Routine parts flow through RENERA-Enertek (2022–2025).** RENERA-Enertek
+(7813652485, not listed) ran 19 USD-priced component tenders between December 2024
+and February 2025, all "FCA, Chundgu (Korea)". The items are module parts: MSD
+sockets and connectors (some JST, Japan), boards and aluminium foil. Earlier rounds
+in 2022–2023 were priced in CNY and USD with delivery from South Korea. In June 2023
+RENERA also tried to buy a used cell-production line from Korea (465383, no
+attachments in the dump).
+
+**Customs set-up.** In late 2024 RENERA hired consultants to obtain a Federal Customs
+Service permit for the free customs zone procedure (628648, 629999). That lets the
+imported equipment and components for the Technopolis building enter duty-free.
+
+**Why it matters and what to check next.**
+- **Korean export controls:** Korea restricts exports to Russia of a long list of
+  industrial goods by HS code. The formation and inspection lines need classifying
+  against that list. Passing title in China or Turkey makes the paperwork show a
+  third-country sale even though the goods are made in Korea and the buyer is a
+  UK-listed Rosatom company.
+- **Payment risk:** KRW payments routed through a US-designated Russian bank
+  expose the Korean seller and any correspondent bank.
+- **Leads:** GPB Komplekt's other import contracts, the Wonik connection (Wonik PNE
+  makes formation equipment), "Huminrobotics", and the "Chundgu" shipper are the
+  threads to pull. Korean customs export data for HS 8543/8479 to China and Turkey
+  in 2025–2026 would show whether the line moved.
+
 ## Not done
 
 - **Design archives:** about 2,300 archives remain unopened. The stream is still running
