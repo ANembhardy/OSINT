@@ -256,7 +256,7 @@ What the genuine DSP material and its surrounding tenders show:
   neutron calibration sources, radwaste handling equipment and pumps. No foreign
   brands appear in the metadata.
 - **Swiss and Swedish spare parts, "no analogues":** MSZ Elektrostal bought diamond
-  indenters for an Ernst (Swiss) AT-130 hardness tester in 2021 and 2023 (363707,
+  indenters for an Ernst (Swiss) AT-130 hardness tester in 2022 and 2024 (363707,
   568676). The DSP spec rules out analogues because the tester is already installed.
   AEM-Spetsstal (Izhora) ordered SKF bearings with analogues forbidden (580376, 2024).
 - **SCC Lauffer press:** SCC orders tooling made to its own drawings for a Lauffer
